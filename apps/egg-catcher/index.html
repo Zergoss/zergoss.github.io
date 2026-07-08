@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Clucky's Catch</title>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="400" height="640"></canvas>
+  <div id="hud">
+    <div class="pill">SCORE <span id="scoreVal">0</span></div>
+    <div class="pill" id="hearts">♥♥♥</div>
+  </div>
+  <div id="overlay">
+    <h1>CLUCKY'S CATCH</h1>
+    <p>Eggs are dropping from the sky! Move Clucky left and right to catch them in the basket.</p>
+    <p>← → arrow keys, or touch/hold the left and right sides of the screen. Let go to return to the middle.</p>
+    <button id="startBtn">Start</button>
+  </div>
+  <div id="hint">← hold left · release for middle · hold right →</div>
+</div>
+
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
