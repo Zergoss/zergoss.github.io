@@ -22,8 +22,14 @@ test('index.html exposes the résumé link', async () => {
   assert.match(html, /See Résumé/, 'résumé call-to-action not found');
 });
 
-test('tictactoe.html exists and is a complete HTML document', async () => {
-  const html = await read('src/tictactoe.html');
+test('tictactoe app entry point exists and is a complete HTML document', async () => {
+  const html = await read('apps/tictactoe/index.html');
+  assert.match(html, /<!DOCTYPE html>/i, 'missing doctype');
+  assert.match(html, /<\/html>/i, 'missing closing </html> tag');
+});
+
+test('egg-catcher app entry point exists and is a complete HTML document', async () => {
+  const html = await read('apps/egg-catcher/index.html');
   assert.match(html, /<!DOCTYPE html>/i, 'missing doctype');
   assert.match(html, /<\/html>/i, 'missing closing </html> tag');
 });

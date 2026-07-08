@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Tic-Tac-Toe</title>
+</head>
+<body>
+  <main class="app">
+    <header>
+      <h1>Tic-Tac-Toe</h1>
+      <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark and light mode" title="Toggle theme">🌙</button>
+    </header>
+
+    <!-- Game configuration -->
+    <section class="panel controls" aria-label="Game settings">
+      <div class="control-row">
+        <span class="control-label" id="mode-label">Mode</span>
+        <div class="seg" role="group" aria-labelledby="mode-label">
+          <button data-mode="2p" class="active" aria-pressed="true">2 Players</button>
+          <button data-mode="cpu" aria-pressed="false">vs Computer</button>
+        </div>
+      </div>
+      <div class="control-row hidden" id="difficulty-row">
+        <span class="control-label" id="diff-label">CPU</span>
+        <div class="seg" role="group" aria-labelledby="diff-label">
+          <button data-diff="easy" aria-pressed="false">Easy</button>
+          <button data-diff="hard" class="active" aria-pressed="true">Hard (Unbeatable)</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Turn / result status -->
+    <div class="panel status" id="status" role="status" aria-live="polite">Player <span class="mark-x">X</span>'s turn</div>
+
+    <!-- The 3x3 board -->
+    <div class="board" id="board" role="grid" aria-label="Tic Tac Toe board"></div>
+
+    <!-- Scoreboard -->
+    <section class="scoreboard" aria-label="Scoreboard">
+      <div class="score x"><div class="label">X Wins</div><div class="value" id="score-x">0</div></div>
+      <div class="score"><div class="label">Draws</div><div class="value" id="score-d">0</div></div>
+      <div class="score o"><div class="label">O Wins</div><div class="value" id="score-o">0</div></div>
+    </section>
+
+    <div class="actions">
+      <button class="btn primary" id="new-game">New Game</button>
+      <button class="btn" id="reset-scores">Reset Scores</button>
+    </div>
+  </main>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

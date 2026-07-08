@@ -1,0 +1,13 @@
+{
+  "name": "zergoss-github-io",
+  "private": true,
+  "version": "0.0.0",
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces --if-present",
+    "dev:tictactoe": "npm run dev -w apps/tictactoe",
+    "dev:egg-catcher": "npm run dev -w apps/egg-catcher"
+  }
+}
